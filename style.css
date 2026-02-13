@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Neue', cursive, 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(45deg, #ffafbd, #ffc3a0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.heart-decoration {
+    position: absolute;
+    font-size: 24px;
+    color: #ff4081;
+    animation: float 5s infinite ease-in-out;
+}
+
+.heart-decoration:nth-child(1) {
+    top: 10px;
+    left: 10px;
+    animation-delay: 0s;
+}
+
+.heart-decoration:nth-child(2) {
+    top: 10px;
+    right: 10px;
+    animation-delay: 1s;
+}
+
+.heart-decoration:nth-child(3) {
+    bottom: 10px;
+    left: 10px;
+    animation-delay: 2s;
+}
+
+.heart-decoration:nth-child(4) {
+    bottom: 10px;
+    right: 10px;
+    animation-delay: 3s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+h1 {
+    color: #ff4081;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
+}
+
+.couple-photo {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(45deg, #ffebee, #fce4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.couple-photo:hover {
+    transform: scale(1.02);
+}
+
+.photo-frame {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: #f8f8f8;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 8px;
+    font-size: 0.9rem;
+    color: #ff4081;
+    font-weight: bold;
+}
+
+.message {
+    background-color: #fff5f7;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px 0;
+    border-left: 5px solid #ff4081;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+.message p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    font-weight: bold;
+    color: #ff4081;
+    margin-top: 15px;
+    font-size: 1.3rem;
+}
+
+.heart-container {
+    font-size: 100px;
+    color: #ff4081;
+    margin: 20px 0;
+    cursor: pointer;
+    transition: transform 0.3s;
+    display: inline-block;
+}
+
+.heart-container:hover {
+    transform: scale(1.2);
+}
+
+.pulse {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.question {
+    font-size: 1.5rem;
+    margin: 20px 0;
+    color: #333;
+    font-weight: 700;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    font-family: 'Comic Neue', cursive;
+}
+
+#yes-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#yes-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+#no-btn {
+    background-color: #f44336;
+    color: white;
+    position: relative;
+}
+
+#no-btn:hover {
+    background-color: #d32f2f;
+}
+
+.hidden-message {
+    display: none;
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+    color: #2e7d32;
+    font-size: 1.5rem;
+    font-weight: bold;
+    animation: fadeIn 1s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.footer {
+    margin-top: 30px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.hearts-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.small-heart {
+    font-size: 20px;
+    color: #ff4081;
+    opacity: 0.7;
+    animation: float 3s infinite ease-in-out;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .message {
+        font-size: 1rem;
+        padding: 15px;
+    }
+    
+    .heart-container {
+        font-size: 70px;
+    }
+    
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    button {
+        width: 80%;
+    }
+    
+    .couple-photo {
+        height: 250px;
+    }
+    
+    .signature {
+        font-size: 1.1rem;
+    }
+}
+
+.confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+/* Шрифт Irgunk SP */
+@font-face {
+    font-family: 'Igrunk SP';
+    src: url('https://db.onlinewebfonts.com/t/08d2cdf373d257e37548ec42344e869b.woff2') format('woff2'),
+         url('https://db.onlinewebfonts.com/t/08d2cdf373d257e37548ec42344e869b.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Применяем Irgunk SP для всех текстов */
+body, h1, .message, .question, button, .footer, .signature {
+    font-family: 'Igrunk SP', 'Comic Neue', cursive, 'Arial', sans-serif;
+}

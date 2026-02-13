@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валентинка от Вовки для Даринки ❤️</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="heart-decoration">❤️</div>
+        <div class="heart-decoration">💖</div>
+        <div class="heart-decoration">💕</div>
+        <div class="heart-decoration">💗</div>
+        
+        <h1>Для моей любимой Даринки ❤️</h1>
+        
+        <div class="couple-photo" id="photo-container">
+            <img id="couple-image" class="photo-frame" 
+                 src="photo_2026-01-13_15-18-57.jpg" 
+                 alt="Твоё фото"
+                 onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'">
+                    </div>
+        
+        <div class="message">
+            <p>Моя дорогая Звёздочка,</p>
+            <p>Сегодня, 14 февраля, День всех влюблённых. В этот день я хочу сказать тебе спасибо за то, что ты есть. </p>
+            <p>Твоя улыбка для меня как солнце в пасмурный день, твои глаза - это то на что можно смотреть вечно,они как туманный лес, как самые красивые драгоценные камни, как звёзды в небе. Именно с тобой я понял, что такое настоящая любовь и счастье.</p>
+            <p>Я благодарен судьбе за каждый момент, проведённый рядом с тобой, и мечтаю о том, чтобы таких моментов было как можно больше.</p>
+            <div align="right">С любовью, твой Вовка ❤️</div>
+        </div>
+        
+        <div class="heart-container pulse" id="main-heart">
+            ❤️
+        </div>
+        
+        <div class="question">Даринка, ты будешь моей валентинкой?</div>
+        
+        <div class="buttons">
+            <button id="yes-btn">Да, конечно! 💖</button>
+            <button id="no-btn">Нет 😢</button>
+        </div>
+        
+        <div class="hidden-message" id="response-message">
+            Ура! Ты сделала мой день самым счастливым! 😊💕
+        </div>
+        
+        <div class="hearts-container" id="hearts-wrapper">
+            <!-- Маленькие сердечки будут добавляться здесь -->
+        </div>
+        
+        <div class="footer">
+            Сделано с бесконечной любовью для самой прекрасной девочки ❤️
+        </div>
+    </div>
+
+    <canvas class="confetti-canvas" id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
